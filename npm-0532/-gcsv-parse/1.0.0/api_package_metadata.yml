@@ -1,0 +1,51 @@
+{
+    "name": "-gcsv-parse",
+    "version": "1.0.0",
+    "description": "@satoki00",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "postinstall": "node index.js"
+    },
+    "keywords": [
+        "hack"
+    ],
+    "author": {
+        "name": "Satoki",
+        "email": "t.satoki111@gmail.com",
+        "url": "https://github.com/satoki"
+    },
+    "license": "ISC",
+    "_id": "-gcsv-parse@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-bRxbp0/iBAJkskCsqJWO33otpEUYQTu9W1e0cw3ILyQLYwvL+BzIm7jZl8zhU1vIIxkd1xOJZSEcFXdNn+Yy6w==",
+        "shasum": "0f35ca01d64b086a594e5d54ee88e79e034d22e0",
+        "tarball": "https://registry.npmjs.org/-gcsv-parse/-/-gcsv-parse-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 682,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCF3KRWBN+arCmkFtO/HKhyKLEINRpYp2QNU6tSprpdNQIhAJVIHdUUv01ASyfQ0vlHq7pJK+4z7N478IE+N5TBAmbM"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "satoki00",
+        "email": "t.satoki111@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "satoki00",
+            "email": "t.satoki111@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-gcsv-parse_1.0.0_1721378776438_0.12739535126933688"
+    },
+    "_hasShrinkwrap": false
+}

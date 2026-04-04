@@ -1,0 +1,45 @@
+{
+    "name": "02mynpmpackage",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "02mynpmpackage@1.0.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-Az9eVNkton9wj7AneqYl9t4ahqp7qYwoVphZccpFSyqw/s1u4haN+oXaTpv/wIN4pws/chPQrSgLvbY0/Lm0Dg==",
+        "shasum": "ffbdecca0caa1b6dfc69819d0d68eb2f6272a9d0",
+        "tarball": "https://registry.npmjs.org/02mynpmpackage/-/02mynpmpackage-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 312,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo5LxCRA9TVsSAnZWagAAosUQAIDCU4gcsO1ycNF/YjQz\nU9+OyjX8/i/lFNEzK3ZthC0wCOeidF60NzvAkStnFb6hYQRCQKXUHzERY0MV\ncYmd613enKTUSQskc/DzVyoZbo1NX6I7pje82NZIMhw9L0rNYjT0ymojjPF5\nUFycGvjjb/y5q4EIeTEwViGLUOQwf+H3/D35XsMAOTyONlmtOFh3DChzYiuD\nRX3tYus0e0sCLCc3qeFYAwD7FQjixS6+lIR9RDwplYPnF6F+Ej/rnV3moATA\ncvR2jYFy2uO5p07xuz/l5YxSdQhCDJuZL80r30lvGoNfut+5myc6AmZFBdnO\n/uP3BSPaopFvjlvZLXcgt8EX1lucwB7uxSQtqDx/fSxIXYC8nRNL8tN7StRp\naqWJBAqB0tlo7dF0jPDq6G3j1CxJV7D9SitpH1S+/L5A39F3l5OscaERQY+F\n6x6MHwoo9U471envCT3neN09eOu1pQfvGMs6Xkr1XYEKXCBsmDyUjHaG4h9m\nlnIcViKToIpZX78f7OgeIS+oKR662f/0huqcrxKyBO3b7pE5kubWEpfV28Uh\njJBFn8eA7lB4HGX5NnJic81/S+7AxpBiv95YLU0boAY6g54fHJDKv02cc0dg\nMYUjjGINq7d9V3QREUmRfnaLkRSecjWTI/2mdzsTjySOkjSJy7wMEonEkSSK\nLwUA\r\n=ioTB\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC8frSHVuFLn22hIBbNWYN1FjAd6+hXUMny3yKPBIMSOQIhAJw3DN33COAuXOucIlvpvPGkPUA7I2HqLNl2O1hvfOrK"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xlh4121",
+        "email": "1605961611@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xlh4121",
+            "email": "1605961611@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02mynpmpackage_1.0.0_1621332720529_0.5140742127113578"
+    },
+    "_hasShrinkwrap": false
+}

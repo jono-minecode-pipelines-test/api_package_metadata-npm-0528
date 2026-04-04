@@ -1,0 +1,49 @@
+{
+    "name": "031212-custom",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.27.2",
+        "lodash": "^4.17.21"
+    },
+    "_id": "031212-custom@1.0.0",
+    "_nodeVersion": "14.20.0",
+    "_npmVersion": "8.15.1",
+    "dist": {
+        "integrity": "sha512-EHPepU4NhE+cbkq0v6dze4JLRSDXfVXpAWzHavHG/f/mvcjFJyxwRXTK/LGTIoqkSHxt4tP3BYX60aDS1aDITQ==",
+        "shasum": "6dc32a5d927e0d09c7da34e5d756876b35d2cde9",
+        "tarball": "https://registry.npmjs.org/031212-custom/-/031212-custom-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 487,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBdaPN8WUAAUZtD/o768jzsthzRVMxvoEgLzq9d/LplbAiAbG2/ETz2pnwZpqVmKWB2FLiH/8NhYQ1s8Sn6xZA7GZg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi6i98ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpYoxAAln64AMQBHWzV+MWRphHSzhWXCxLZTcpDc0mcSplIqZ7J+mTF\r\nqTrNR3etACdBtIm2OXbqKiZQTbQ7J3tVVR8SBj4Fv+5wSUU9WZLSNf0hUe61\r\npFbc1gtR0i5y17XXJRsMfKLkl0hAYzfSIcpeflN/SobhCQwH3yVvGWe+tQz2\r\nZkI3tD5YtXVE4zbXm8hHmE2/tZ8vgDyblAwEX6LyW73NVnYxOvMMJiH7+sEI\r\nLpmKmKmMNkVlzYGkKF3Hzs7M1BQU9DpZSowAwvUUR2OSgse8r+XVhte0MUVz\r\n3lmZPhve3YLqXO9X4CCqxavjfzvysobzCfwVDsaRxPfYuXaZO7VAvFEbyHhb\r\nJ6NECKhJLLL4/dAUBfSx4fMAmYcpHLePopVDrER42isGQRI81Jr4KoWLn52c\r\nBcp+rouKWL/TcSejzeX23jY30QjHJmU/ffSQ1MXhU5dK45DLy9Ad4sVwvwFS\r\nBYRY4/xXFzBS0Q7G+o9EfWrHhpGLsN5iOP6JNK0Q4mUg+azE5hyYGHT1CBC4\r\n5SvudFSvMVX22SJ+2+CZ9c8GWPQIW+v2lXUSzvxW34LNgizRqC6xvCB42lF7\r\n0lmh7sHfwDqiRd+5M/Kh5XNxswcIgD3tbAM3W2SzCRoHIcLQ0Yl/auCZ4Nbe\r\nXdey3Rc6dl6x4KFPTAah+lc5gqu0HOHDkCc=\r\n=ExjX\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "xiuxiuxi",
+        "email": "3306403397@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xiuxiuxi",
+            "email": "3306403397@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/031212-custom_1.0.0_1659514748398_0.7296831095748963"
+    },
+    "_hasShrinkwrap": false
+}

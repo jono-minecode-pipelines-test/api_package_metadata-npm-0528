@@ -1,0 +1,51 @@
+{
+    "name": "-ginquirer",
+    "version": "1.0.0",
+    "description": "@satoki00",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "postinstall": "node index.js"
+    },
+    "keywords": [
+        "hack"
+    ],
+    "author": {
+        "name": "Satoki",
+        "email": "t.satoki111@gmail.com",
+        "url": "https://github.com/satoki"
+    },
+    "license": "ISC",
+    "_id": "-ginquirer@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-uQc1JQmz5hofglSZzU0QtDHdvx1ZrXKij2ndF+ba0Po3CDA6wfEzCKFH7G8HeK1ex85wMMfJYM0RnPZf5nwwag==",
+        "shasum": "1bb38140b25219c6804959d3937e792c98a05c43",
+        "tarball": "https://registry.npmjs.org/-ginquirer/-/-ginquirer-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 681,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDql4MhtXV9yyzUT80OeG+xHB2eQG5lJphtAify98F9xAIgLwDITs/Bq9jyJhFJdyGJ0sQvmSNrj4nL5W4d7Oa/CXI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "satoki00",
+        "email": "t.satoki111@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "satoki00",
+            "email": "t.satoki111@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-ginquirer_1.0.0_1721274111651_0.2635397143677516"
+    },
+    "_hasShrinkwrap": false
+}

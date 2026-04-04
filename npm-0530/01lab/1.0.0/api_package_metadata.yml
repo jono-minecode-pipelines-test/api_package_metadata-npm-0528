@@ -1,0 +1,45 @@
+{
+    "name": "01lab",
+    "version": "1.0.0",
+    "description": "",
+    "main": "logger.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01lab@1.0.0",
+    "_nodeVersion": "12.7.0",
+    "_npmVersion": "6.10.0",
+    "dist": {
+        "integrity": "sha512-qTqCQQKkagITXljLTcpCdVPOtSpo1Mvn+MvSAZftHpvfsSInnq+mAfIoqcRtu2YLFXcUmxFqMzBT0gHzUxD1Pw==",
+        "shasum": "e7cf422b7c5f2a04efd91af806972f137adb68e9",
+        "tarball": "https://registry.npmjs.org/01lab/-/01lab-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 706,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdzmh9CRA9TVsSAnZWagAA394QAJLq9HzuTXwPVtTp3750\n78Iu2XWtguX8UlxfITgNGVcQTKMRn++W9xAm/8cHvJ2tK9Mn6mdF0fvzphF1\ncnDH25j4jg6WHdvxUJpIwnrZFxgbNHydkEs2IkbysuBu2ElfozQlMJ94pw9l\nR5P+eH3niaK9DHrTbS3rkUpEl74O0HWFTKqCqSeDcXVDI0jGFJfEys/P5470\nvzlvIuKa2I6LAwekl7RdfYqQyghcAWGheSauvrTAiIutz+4QYT8wNelh0GCi\nxNKqy2YQu7f4QYh7gGQTJU39Gna43MCiAnapHnXJcnJ28VIY3aTkuSyPIz0f\ng92GpyCdSzie0qCziU/pbJVo3oJ4BLJZbv0UGZc26rDvBy/MokyWZhZ626Aa\n16gLJ8H/bWLWHipDN5YxH2pAOhp1A6jU3C4WSz7GZbYZWHls2m6KBL5A/lPZ\nQE5dvveH0naUSt7iR8yMUklyMYLQ/7RmCyELoOOiPLBoUhRmum8NccrvJt34\n+kDF3vXU82SyhoMowVBWz+EWIwb4LiH3MUc9W7aXPmgy7gytlWrvW9tp8OJt\nnwRe9jR1z443rI2Dv8qOYLIGdu2n/RuUXqLdi3FvmXhEXrVZ6au/Bpq5ji6+\njvRWzAUOLkjVmN6892thKSNMtfiL4zz6d89zhfX/lZi4Mm+1O67AFWujV7fL\nkEei\r\n=AMxr\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICmX6jWo8EN6wSSy10czje35z+vYsdDVc4sAesm72gG8AiAK7mXrv4qqbMUn3Fl+YtmXdNt+JRi6gphE3cPrBl1JyA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "yogitajain",
+            "email": "yogitajain2397@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "yogitajain",
+        "email": "yogitajain2397@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01lab_1.0.0_1573808253097_0.5929315439565068"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,69 @@
+{
+    "name": "0auth-sdk",
+    "version": "0.0.11",
+    "description": "0auth-js-sdk",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "test": "mocha --reporter spec",
+        "build": "tsc"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/TokTokHan/0auth-sdk.git"
+    },
+    "keywords": [
+        "auth",
+        "login"
+    ],
+    "author": {
+        "name": "toktokhan.dev"
+    },
+    "bin": {
+        "log-run": "bin/cli.js"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/TokTokHan/0auth-sdk/issues"
+    },
+    "homepage": "https://github.com/TokTokHan/0auth-sdk#readme",
+    "devDependencies": {
+        "chai": "^4.3.4",
+        "mocha": "^9.1.3",
+        "typescript": "^4.4.4"
+    },
+    "gitHead": "150b41cf750cadd807b5a6a8bf9256fd4d89d71e",
+    "_id": "0auth-sdk@0.0.11",
+    "_nodeVersion": "12.22.1",
+    "_npmVersion": "7.13.0",
+    "dist": {
+        "integrity": "sha512-WgC42BcFhItFNa7PISdIP5lK23IkrSg30zD/gtnp3kxhncXi1rYJ2s60y1wsPuH/6F2CuRdnBmSDoP7xS9K+cw==",
+        "shasum": "151a1492dba1ff70b5b715ee306016b77b80a358",
+        "tarball": "https://registry.npmjs.org/0auth-sdk/-/0auth-sdk-0.0.11.tgz",
+        "fileCount": 15,
+        "unpackedSize": 8203,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhlH3FCRA9TVsSAnZWagAAKjAQAI/TTjxjvjHtduC71G3b\nsqS0gDKR0xoMitrbbtKN+NhVaFv/SOZHzlxiOUJfygY+xGoePNKNTRaXmarL\nuYtLhxDm/4f6FrAAzYvZ2uwRjH7CYQs6wXWvxv7TmVYfMjxXKFO69jH4JnFR\n9pdq4rgjC0aHovH6DCgHUkgsg2aF24mckSODQtYhp51dNPFZXsAgVsRJnDmC\nTq/XuvFqsje0gUm5enOiR658BlQYY0wgUDcBU79t34dwIpo4YM9vHALIo4Uo\n97UL/jR1+5iAxLQKz4AC+yF7e7mq/Gv8tosRY8xRzl72XcZIZyR3/yCY+GqO\n+BltmkdZBQKdfbTRZuwTRTK/dlxA/SGlRxBDyh5m3iN6f3ntn6XxqtCdfnMC\nOivptlEdeDiGOhzjoKPxPOKX7775NSwQktiQyZS1XyZlZwH4eozpayj7XXjf\nybcJvlnl7WRr72SlbhFpbOSRmxB+GZJR3Pbee/nB85pQq0gVFQ5lMxkgCFFg\nKaCLHI513raac++RcsScKO0mx/5G2c/jkuZShrINw/FviYKP4J06h5jtFt+3\ngIVvLA3BM4k8brExv8Pefj5rOrQzJ8q8tjYEjqj422/sCfDyoUqS3ypfv1U5\nopRjymxPUTC+SArszFHzrsV3SPwaefrw6iPiZjOrkwZkX1q4pdzQQ3AMaHY9\nKX2S\r\n=mxD/\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDpPGspVe8nM46tOlwZeCbTHg5Q7KHILP22xQL5sQ0THQIhAL3O9lGafY/WSkIB6nyaLRTftBJXuCiokWL6f/xxUQ2s"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "toktokhan.dev",
+        "email": "toktokhan.dev@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "toktokhan.dev",
+            "email": "toktokhan.dev@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0auth-sdk_0.0.11_1637121477118_0.941403143399699"
+    },
+    "_hasShrinkwrap": false
+}

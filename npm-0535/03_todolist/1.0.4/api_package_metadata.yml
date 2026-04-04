@@ -1,0 +1,58 @@
+{
+    "name": "03_todolist",
+    "version": "1.0.4",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03_todolist": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/chalk-animation": "^1.6.3",
+        "@types/node": "^20.11.7",
+        "boxen": "^7.1.1",
+        "chalk": "^5.3.0",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.2.12"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "03_todolist@1.0.4",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-tS7yxmufWi3x2pIHsHSY9Wi3Wij6BLMTVcGz+i+eZ8f4z3N9SEajeVqk51A9G0qS7znttlCIzsLlfQ9VFoo6TQ==",
+        "shasum": "73bdc17c15cd74411e5c98f67744ee2a2b6b0b1f",
+        "tarball": "https://registry.npmjs.org/03_todolist/-/03_todolist-1.0.4.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16174,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICPaHCnbCbT/g4hrzU94/Wf3hd4tWa8AHHPTpvtIs6SXAiBUmrdJAi9Z9OBlTBvt3MNBAGpsrBnazxw5iHm0wg+GYg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqrazainab",
+        "email": "iqra.learning23@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqrazainab",
+            "email": "iqra.learning23@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03_todolist_1.0.4_1706617305721_0.7022568195020416"
+    },
+    "_hasShrinkwrap": false
+}

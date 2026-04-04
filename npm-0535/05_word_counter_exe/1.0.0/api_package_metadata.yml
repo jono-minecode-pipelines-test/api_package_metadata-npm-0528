@@ -1,0 +1,53 @@
+{
+    "name": "05_word_counter_exe",
+    "version": "1.0.0",
+    "main": "index.js",
+    "bin": {
+        "05-word-counter": "index.js"
+    },
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.3"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.10"
+    },
+    "_id": "05_word_counter_exe@1.0.0",
+    "gitHead": "90472a936a75d5c2059aeac66796999ab5586608",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.8.0",
+    "dist": {
+        "integrity": "sha512-VPH1lTUeoDX6uDLiAkwIy31UkZqSTKc+T7InjkfKKn6tSA1QhcAkxs9CV0Cuk14CUR1wHC2JZfTESrypHXfMvA==",
+        "shasum": "277fd96c822c4999dbaf296f7944958c69c68808",
+        "tarball": "https://registry.npmjs.org/05_word_counter_exe/-/05_word_counter_exe-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14156,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCOHN+lQHl8ANeB4CCibujsKepXW8rPMBUduHLQ0FBkLwIhAPCZDBtH95UGb2FNfZ5g0XeGTGOFXc9hzdrueQFZy6rn"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aaaaaaa00111111",
+        "email": "faizanoleka@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aaaaaaa00111111",
+            "email": "faizanoleka@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_word_counter_exe_1.0.0_1691603038681_0.7840020642933492"
+    },
+    "_hasShrinkwrap": false
+}

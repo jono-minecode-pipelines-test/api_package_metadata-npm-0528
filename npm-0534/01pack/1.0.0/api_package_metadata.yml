@@ -1,0 +1,45 @@
+{
+    "name": "01pack",
+    "version": "1.0.0",
+    "description": "",
+    "main": "logger.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01pack@1.0.0",
+    "_nodeVersion": "12.7.0",
+    "_npmVersion": "6.10.0",
+    "dist": {
+        "integrity": "sha512-nyFhd1XMZFSssgkiwGjQqkJQPE/ST/THGxDG8XoPs/Ct4MYrJ9VqUVt2bQORqOS96fvvjwyQBtjuNe/dHF6KSg==",
+        "shasum": "45388b5a5c3fa5384988e4cd8b77b8645fe6b8b2",
+        "tarball": "https://registry.npmjs.org/01pack/-/01pack-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 704,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdzpeCCRA9TVsSAnZWagAAfsoP/2MdtA9mzFsRGF2n10CV\nl1IangHf7sXE86mueuhIGsTkYwplYoqeC1V1n3OKgB8jlsKnZCnAP2wlrYrx\ntZ4IJdlyQ5pMQwWY1OuGHetZ4EKb1LZK3jFwoj2atG94WmU7kpHTOtu/jXgD\nEsnl05pBiWB9NmvIrX9eatioK38xvdcVPIR4qP0CzOKaOCZixjE+EmizZQxF\nlhVubqTyB1i7tPh1xB/chkIQvOJ1oSlX+BTLZefgYiKKnUeStMDfcCkwAPry\nH819UmbvLLvF86Y8OBMJ/gCJOJAgqTv0jOIAnYtP6ygUDqKhW1duYEugg02q\nWS/Zq5tyVc4BQIwAU8X2VoQK+5gzFhN1iW81djNAYQ9E2iKnAyQqQPpsaMKr\nSXBwm6mrephzXMHkV3RvzVMn2BfM272DUc6NchJAlimjNguMRImvzvB2dkGY\n/XjUIdQd77My3u6YJri85uaK9HzCUHce460HJcs/pmTdEE/YUI3uRP/+79n3\n4uFJj+SWJ60sAfTEOr6Taa0+xXyGnSWXn8xYi5hrrp+jwubpgeeEBhMU+e6z\nNXF3rQt0JsiKpa1IMMXkPH+ixrl0Nno89ZEdx50hxNz1C/wmKyXBTP6uCbkx\nkBwJ5AKr2Guvx6enTjywlPjQGZK8YhQuzNPSrrMNoW3T77b2S1xdtazJ83k9\ndYrT\r\n=Id/3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCie0Yh7uEJxgwAlwiJKFhyocbZTvrCL2AgTuREH5ovBgIhAPCDdDgCzjF3wHNoUb7IuoKs6Fcuf/GjcTSpjh5eh1aa"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "akashnaikwadi2",
+            "email": "akashnaikwadi2@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "akashnaikwadi2",
+        "email": "akashnaikwadi2@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01pack_1.0.0_1573820289952_0.4193812969758004"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "03092",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "liuyueyue"
+    },
+    "license": "ISC",
+    "_id": "03092@1.0.0",
+    "_shasum": "02a7b305e204a96cd9cd1ab498bc06e290e390db",
+    "_from": ".",
+    "_npmVersion": "2.15.1",
+    "_nodeVersion": "4.4.3",
+    "_npmUser": {
+        "name": "liuyeuyue0929",
+        "email": "1009033405@qq.com"
+    },
+    "dist": {
+        "shasum": "02a7b305e204a96cd9cd1ab498bc06e290e390db",
+        "tarball": "https://registry.npmjs.org/03092/-/03092-1.0.0.tgz",
+        "integrity": "sha512-lkQJ1DP/P2Scr2qjSVcmhuXxXrnXzY/+L3DWLY5c9MthSPur/bT9J7bC0JTuFByS4QzX56+p+wVANYBwg7ERug==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIH+0eOtzv2gaq4rPsu+716X34Rh3ILXeB+sYQtycTidBAiBeTExAzyTiAOpclM/REdQWJe95qdWyKv8l9hPMqDZgIg=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "liuyeuyue0929",
+            "email": "1009033405@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/03092-1.0.0.tgz_1489056664070_0.41066967020742595"
+    }
+}

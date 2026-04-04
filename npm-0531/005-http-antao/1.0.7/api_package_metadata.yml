@@ -1,0 +1,45 @@
+{
+    "name": "005-http-antao",
+    "version": "1.0.7",
+    "description": "",
+    "bin": {
+        "005-http": "./index.js"
+    },
+    "main": "index.js",
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "005-http-antao@1.0.7",
+    "_shasum": "239df451f84abeb778e730de7c17d053f5380373",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.10.3",
+    "_npmUser": {
+        "name": "18235174733",
+        "email": "1204764434@qq.com"
+    },
+    "dist": {
+        "shasum": "239df451f84abeb778e730de7c17d053f5380373",
+        "tarball": "https://registry.npmjs.org/005-http-antao/-/005-http-antao-1.0.7.tgz",
+        "integrity": "sha512-R2My9O0HoIaWi/fq3A+CbF9qBZDNL40efprGR+HzVjUPAlAJJwsNXyM7SJPHHOEifqFdzYrtow1L53D3+5brpQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD+5hUZvFrrN86bRD82lYoRVp3E1QpgAwyuiF2FdZR/DAIgSc17jRpUFq4ZSKp7Mf1GrVkTHu5VCLJ3KxGAaEn6FTo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "18235174733",
+            "email": "1204764434@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/005-http-antao-1.0.7.tgz_1501066237467_0.3937641656957567"
+    }
+}
