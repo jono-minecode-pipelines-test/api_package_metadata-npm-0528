@@ -1,0 +1,52 @@
+{
+    "name": "11-student-management-system",
+    "version": "1.0.0",
+    "author": "",
+    "license": "MIT",
+    "_id": "11-student-management-system@1.0.0",
+    "maintainers": [
+        {
+            "name": "maazhasan",
+            "email": "hmaaz344@gmail.com"
+        }
+    ],
+    "bin": {
+        "11-student-management-system": "main.js"
+    },
+    "dist": {
+        "shasum": "e9c326a45e98c7288bdea90eb702d409b0257279",
+        "tarball": "https://registry.npmjs.org/11-student-management-system/-/11-student-management-system-1.0.0.tgz",
+        "fileCount": 3,
+        "integrity": "sha512-iEMNPlDQFJs3zRNJbcc1w5kbOl41MFHD4la9XWp1Q1yb0NA8bNC/+mHdJmcb/mTeB8CitYgdikYhnXeJGZHPlg==",
+        "signatures": [
+            {
+                "sig": "MEUCIQCkO1LJ0cOvyxkfTxy2gQyn5UfnbuRYr5h/5/dy9oEYbwIgIYoZuBbrVY0vgZAQW6P0xmROSX2vYpSSP9mQtGiX8uU=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 17064
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "maazhasan",
+        "email": "hmaaz344@gmail.com"
+    },
+    "_npmVersion": "10.8.0",
+    "directories": {},
+    "_nodeVersion": "20.13.1",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/11-student-management-system_1.0.0_1718394017714_0.46123858540701934",
+        "host": "s3://npm-registry-packages"
+    }
+}
