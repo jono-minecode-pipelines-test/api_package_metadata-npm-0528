@@ -1,0 +1,55 @@
+{
+    "name": "110mmr-simple-calculator",
+    "version": "1.0.0",
+    "description": "A simple calculator with typescript ,node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "110mmr-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "NAUSHEEN"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "110mmr-simple-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-fHHfctZJN0KKsyG9rAJ5LGxBXSfdUiy2sHEDWvRURVcoNeNI/dd6sU6eZ2/wvwZbWu166FxlKUuFqHttNQcA/w==",
+        "shasum": "a382ace827ae234b2e4f35fbcb2566b21892a19a",
+        "tarball": "https://registry.npmjs.org/110mmr-simple-calculator/-/110mmr-simple-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14722,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBLxEyAkDKC+Go9jU+dW/2VZ6Pg76i2VBHaKkvfftABqAiAuphb1f93OmI/TJLYOIkZQ1Yp8XHecSLw++rZ+SBmTig=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nausheen110",
+        "email": "nausheentahir9@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nausheen110",
+            "email": "nausheentahir9@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/110mmr-simple-calculator_1.0.0_1711223342198_0.6446629809231781"
+    },
+    "_hasShrinkwrap": false
+}
