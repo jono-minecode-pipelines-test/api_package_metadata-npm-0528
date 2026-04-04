@@ -1,0 +1,90 @@
+{
+    "name": "126-email-mcp-server",
+    "version": "1.0.2",
+    "keywords": [
+        "mcp",
+        "email",
+        "smtp",
+        "126",
+        "mail",
+        "model-context-protocol",
+        "ai",
+        "assistant",
+        "automation",
+        "npx"
+    ],
+    "author": "",
+    "license": "ISC",
+    "_id": "126-email-mcp-server@1.0.2",
+    "maintainers": [
+        {
+            "name": "tanwenxin",
+            "email": "tanwenxin.2022@bytedance.com"
+        }
+    ],
+    "homepage": "https://github.com/your-username/126-email-mcp-server#readme",
+    "bugs": {
+        "url": "https://github.com/your-username/126-email-mcp-server/issues"
+    },
+    "bin": {
+        "126-email-mcp-server": "dist/bin.js"
+    },
+    "dist": {
+        "shasum": "4343a06a1f0bb8141687799ffa01a0a0393ef404",
+        "tarball": "https://registry.npmjs.org/126-email-mcp-server/-/126-email-mcp-server-1.0.2.tgz",
+        "fileCount": 6,
+        "integrity": "sha512-7FDL9W/nz3+Fs0Pj0BsslfyFYI3c/4bpyRQ8pRVogBlEW3zaMSNX46r7zF6E34wUOAzw3BksZ/6WZ8Hb5qW4zA==",
+        "signatures": [
+            {
+                "sig": "MEUCIHyoSVP/IhmrzhYP5T7cNs8BdvbpyIVL8wo37L097gW1AiEAo4F+Qu602wNDI89AhWD3Zn6jDL8q9yFhcc9U5b8JipI=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 18005
+    },
+    "main": "dist/index.js",
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "module": "./src/index.ts",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "gitHead": "8f405a586e2592b42f3f8abdc7c59b584313fb91",
+    "scripts": {
+        "dev": "npx @smithery/cli dev",
+        "test": "node dist/bin.js --help",
+        "build": "tsc && chmod +x dist/bin.js",
+        "clean": "rm -rf dist",
+        "start": "node dist/bin.js",
+        "prepublishOnly": "npm run clean && npm run build"
+    },
+    "_npmUser": {
+        "name": "tanwenxin",
+        "email": "tanwenxin.2022@bytedance.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/your-username/126-email-mcp-server.git",
+        "type": "git"
+    },
+    "_npmVersion": "10.9.2",
+    "description": "A powerful MCP server for sending emails via 126.com SMTP service. Perfect for AI assistants and automation workflows!",
+    "directories": {},
+    "_nodeVersion": "22.17.0",
+    "dependencies": {
+        "zod": "^3.25.46",
+        "nodemailer": "^7.0.5",
+        "@types/nodemailer": "^6.4.17",
+        "@modelcontextprotocol/sdk": "^1.12.1"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "tsx": "^4.19.4",
+        "typescript": "^5.0.0",
+        "@types/node": "^20.0.0",
+        "@smithery/cli": "^1.2.4"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/126-email-mcp-server_1.0.2_1755171161755_0.34136023530499093",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

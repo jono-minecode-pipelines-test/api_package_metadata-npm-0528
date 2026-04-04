@@ -1,0 +1,48 @@
+{
+    "name": "123zrd",
+    "version": "1.0.3",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "good": "./index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "123zrd@1.0.3",
+    "_nodeVersion": "12.10.0",
+    "_npmVersion": "6.10.3",
+    "dist": {
+        "integrity": "sha512-0etUF25s9olFvq41KebQg0u3EpqRHD/qWNzNBq3am32PFkgQcPMEVUxffvRrg5pGZTBWY6xoS0YWhx9vcrm1TQ==",
+        "shasum": "69788ae424672c2a67231148fc5d7f03947f4109",
+        "tarball": "https://registry.npmjs.org/123zrd/-/123zrd-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1362,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeeB7ACRA9TVsSAnZWagAAA2kP/1gwSqj+3yIrfOrmgzFI\nWTTVGKXCRGY0KOkyWqyDPHedNfd32Fbh92IzW6iyUzQCxRwjMrZRCPFqFlWW\nueuqd80yaYKA+nfCNrDnJw3Nr3OsweG+mF9lFVlK1LRewR+RWmqBSa8TqWIX\nM4jRmMK0hTkXTHYvBTbbPLqxqothjzbgVa0nuBbfku18KsVEgRisUwHSGpBT\nVmdjcH2/DWeWJqT2mnhcV2zrk+Siepz1YKLIqJE18fWy/5472RslZ2jKY2mC\nK3giw6TQdLWLXV1vWPqH7sByUUWJ5gxFbEm56/KVy3Qq2EC+bVhY9Fg4rDaw\ndiA/U3Fn7ksgCDwPKJVmeFqDYXgXR8CvJWl72ec/UZyx2CbjuqQDbkL11zMG\nfHnHry3K0JAS5fLQdRJloMcdc6cmmej00IURkGBmPYMu5tR6R4Is2Y+zBppz\nd1G3Q4nEMOi84s/hoVWhGYdOyR8T5DSnKpoUVlttHtF/KaiheM9vP27eLnfy\nKZhhZvuUKC4zq5NQHSgRqIFrFCxWv97c1QIEFGF22ctBFctC1ztAFhEnC8sm\nlfnCu4Boct8szOJQkCMfzc3o9ukk6hAqElpx4ywv9LH0KZhNdxPOGFUSpUB/\n7kdYBwRKgxV+qg60IziRwT8iTlarPG5up2KouoBfOzse4uoqKnCeCuQvvIl6\ne3Rh\r\n=0Upx\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGzSVP6kvv4TpjIkroWeCn5sS414bwh2cVqfcogX3LOGAiEAyNKg4zLoh44QyVr2gIjH31dAtSnHPjWZIZ47yrS8RM4="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zhangrongdie",
+            "email": "154104839@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "zhangrongdie",
+        "email": "154104839@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123zrd_1.0.3_1584930495586_0.35355408575038516"
+    },
+    "_hasShrinkwrap": false
+}

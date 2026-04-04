@@ -1,0 +1,49 @@
+{
+    "name": "1608page",
+    "version": "1.0.2",
+    "description": "this is 1608page good!",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "jquery",
+        "angular",
+        "ionic",
+        "boostorp"
+    ],
+    "author": {
+        "name": "1608"
+    },
+    "license": "ISC",
+    "_id": "1608page@1.0.2",
+    "_shasum": "465d103d9785037f9507cac0015b20edb141800e",
+    "_from": ".",
+    "_npmVersion": "2.15.1",
+    "_nodeVersion": "4.4.4",
+    "_npmUser": {
+        "name": "qingyun16081",
+        "email": "11111111@111.com"
+    },
+    "dist": {
+        "shasum": "465d103d9785037f9507cac0015b20edb141800e",
+        "tarball": "https://registry.npmjs.org/1608page/-/1608page-1.0.2.tgz",
+        "integrity": "sha512-0AkaYQreM9ToLcVHfuzLmktBYa9AykFWxPvl05IadCZHhu/iaiQeGKeSYSR6GCeLuGnSFMHTX195t0svQIClqQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCZuPpkCsAg5EIp72rciSqOMDDyw7LiTYritx8AYSqkhgIhAMXhKz13GMMNq1Vza0xP+GsKcAX6v+YatbMG8QkK+a+0"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qingyun16081",
+            "email": "11111111@111.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1608page-1.0.2.tgz_1477301415189_0.7836401453241706"
+    }
+}

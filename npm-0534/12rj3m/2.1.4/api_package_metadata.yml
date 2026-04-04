@@ -1,0 +1,45 @@
+{
+    "name": "12rj3m",
+    "version": "2.1.4",
+    "description": "12rj3m",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "josephlopez986f"
+    },
+    "license": "ISC",
+    "_id": "12rj3m@2.1.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-bc3R6XW26G5pOdOlFtXyzKJd/73Z55FUwyk82r0IiGCBO+XDIgOMpQHrZSl0ZE551sX4DNY/Ai9T1jN6actv1w==",
+        "shasum": "3d857c5239f2095a36d76df60845709ed81a2e06",
+        "tarball": "https://registry.npmjs.org/12rj3m/-/12rj3m-2.1.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 887,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCi54JsUUEn9mY9YP68V1FG9h4RBYYnqeB8KsjYwerLUQIgOXqVQiz3i5wyhqX8Jg1Ao1BIeTtGSJsStHkdC85IOsc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "josephlopez986f",
+        "email": "josephlopez986f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "josephlopez986f",
+            "email": "josephlopez986f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12rj3m_2.1.4_1683485962699_0.8665904969101144"
+    },
+    "_hasShrinkwrap": false
+}

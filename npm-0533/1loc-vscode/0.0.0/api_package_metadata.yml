@@ -1,0 +1,70 @@
+{
+    "name": "1loc-vscode",
+    "description": "VSCode Snippets for JavaScript utilities in one line of code (loc).",
+    "engines": {
+        "node": ">=14"
+    },
+    "scripts": {
+        "dev": "nodemon --watch src -e ts,js,mjs src/index.mjs",
+        "build": "node src/index.mjs",
+        "package": "yarn build && cd extension && vsce package",
+        "publish": "yarn package && vsce publish"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/codeshifu/1loc-vscode.git"
+    },
+    "keywords": [
+        "vscode",
+        "1loc",
+        "javascript",
+        "utilities"
+    ],
+    "author": {
+        "name": "Luqman Olushi",
+        "url": "https://twitter.com/codeshifu"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/codeshifu/1loc-vscode/issues"
+    },
+    "homepage": "https://github.com/codeshifu/1loc-vscode#readme",
+    "devDependencies": {
+        "nodemon": "^2.0.15"
+    },
+    "dependencies": {
+        "glob": "^7.2.0"
+    },
+    "version": "0.0.0",
+    "_id": "1loc-vscode@0.0.0",
+    "dist": {
+        "shasum": "5fd64c913204934ed6d8e8a8aea9757e65a0a722",
+        "integrity": "sha512-2jdJSk8T0Zafk9OB01pwr6wRLyTfve+5zMYlhAoxXQOeR2RjIIzndrZWOgMvCkTMmVBfIAqtfTnwicW60q5RKQ==",
+        "tarball": "https://registry.npmjs.org/1loc-vscode/-/1loc-vscode-0.0.0.tgz",
+        "fileCount": 324,
+        "unpackedSize": 463028,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhoBV7CRA9TVsSAnZWagAA2AwP/ReXEJiz3Q8hGPE7Yr62\nfbnVtahUOmISLH/71nR8uUBDzmZl+583+7AQxsaBKSOloxqRr73EwPWGknwM\nm6QQ5qZXas695tjdFiWcaL6pyYKa2Z24iqrI0TRcJRcTXLn1TbO9Va2tmvFM\nOF8H6bPDmHhuqJwI2N4QyI1zZpxZ5/O3Ms9I40qU8yrZAri7f/5HSUTGLVN1\neswS+jzNIKLVITaDPDh8+8Gges6AMCQ7kdMuaiShlnamQb5W7bM2V+62XPCt\nO/2CX4XgQ95YLm5uXcGpQS8pA/ph40QSKt6O8MTIxsPL+YRexiH4TnAaEe+2\nrP1/ESO0+BvykE4lQ+kwDTpqm8bbdIA2/te7HcEnqDU8w2HQshxM0Eury4sB\n+4ddxlZrj+ceDFHCJH2rhHhsA/6yn/u0LFQHigLxE2wb0rbiLu87sdmryfI9\nkfdNm1Z+zo2tyHgAUNtLr90cj6RqAPyR+xSkXsU8eLyC0DpS3EVLxUyvJarL\nuxN6o4CYZAyRXh3XAkOMuqNHEyTyF3Nitd2F96tLItxej9l2VJ3UsGrsebd7\nLxrwz+tcbmISq+yeJ1SyFm22iUAaRVFkUr11GEg888+TBDAatq/8peFjhNHN\nkPaTUz6/gvIc5qGDjSLCVKbRHS1XyhXEeE3c4AJR7yLohTGUVSU4s260Qbk6\nFTGI\r\n=eCVk\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAljMu/6nIascwwilZDmUAuyTj/VAUmeM0oCG8Q4sUYhAiEAvFpzbu/9LJYr8rv2HEWSADybeYqhKT/ZagGC3bvOMfo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "codeshifu",
+        "email": "olushilukmon03@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "codeshifu",
+            "email": "olushilukmon03@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1loc-vscode_0.0.0_1637881211780_0.5910110237468849"
+    },
+    "_hasShrinkwrap": false
+}

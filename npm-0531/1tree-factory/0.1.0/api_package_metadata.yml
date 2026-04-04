@@ -1,0 +1,67 @@
+{
+    "name": "1tree-factory",
+    "version": "0.1.0",
+    "description": "Factory that facilitates creating 1tree instances",
+    "main": "index.js",
+    "scripts": {
+        "build": "gulp",
+        "test": "mocha"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mojule/1tree-factory.git"
+    },
+    "bugs": {
+        "url": "https://github.com/mojule/1tree-factory/issues"
+    },
+    "homepage": "https://github.com/mojule/1tree-factory#readme",
+    "keywords": [
+        "1tree",
+        "tree"
+    ],
+    "author": {
+        "name": "Nik Coughlin",
+        "email": "nrkn.com@gmail.com"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "1tree": "^0.3.2"
+    },
+    "devDependencies": {
+        "babel-preset-es2015": "^6.18.0",
+        "gulp": "^3.9.1",
+        "gulp-babel": "^6.1.2"
+    },
+    "gitHead": "64adb230cf9d23737601703657ae70ad8db52af5",
+    "_id": "1tree-factory@0.1.0",
+    "_shasum": "e974a8aa697ebe9e0f0af53369c28bdfcd0648e3",
+    "_from": ".",
+    "_npmVersion": "3.10.3",
+    "_nodeVersion": "6.5.0",
+    "_npmUser": {
+        "name": "nrkn",
+        "email": "nrkn.com@gmail.com"
+    },
+    "dist": {
+        "shasum": "e974a8aa697ebe9e0f0af53369c28bdfcd0648e3",
+        "tarball": "https://registry.npmjs.org/1tree-factory/-/1tree-factory-0.1.0.tgz",
+        "integrity": "sha512-3Org2M8bTIjLNGWsRETYM8rObRVyyvupDRAOlc0PE7AAiLsxi42cLuaTviZv+bVeUNlD9nnVb1VQp0DSIGq3PQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIC3NycMvLBJLHAhd++keNHCoBQ4QmyrqXAYwB2Y0jtSKAiBOoT0d/j29dhOB+ipSrv7zo2WcdxA+6epZz4dE70GeJw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nrkn",
+            "email": "nrkn.com@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/1tree-factory-0.1.0.tgz_1480633739447_0.4187064254656434"
+    },
+    "deprecated": "Moved to @mojule/tree-factory"
+}

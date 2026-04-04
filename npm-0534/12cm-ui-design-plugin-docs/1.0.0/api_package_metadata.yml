@@ -1,0 +1,52 @@
+{
+    "name": "12cm-ui-design-plugin-docs",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "docs:dev": "vitepress dev docs",
+        "docs:build": "vitepress build docs",
+        "docs:preview": "vitepress preview docs"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "sass-embedded": "^1.85.1",
+        "typescript": "~5.8.0",
+        "vitepress": "^1.6.3"
+    },
+    "_id": "12cm-ui-design-plugin-docs@1.0.0",
+    "gitHead": "d91c2365ebcc075ca0eed62b818b93e2f5932586",
+    "_nodeVersion": "20.17.0",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-zIn8KfEa3m6D7Jj2fkjOTYTqkZ317jdFP2VJ1hgAZPCQ3gleZhzwRJRCIsiMZPp791miqeqW2t9Bp2V9BM5A6w==",
+        "shasum": "02069760b20636148a59b554b9de466c1924bb55",
+        "tarball": "https://registry.npmjs.org/12cm-ui-design-plugin-docs/-/12cm-ui-design-plugin-docs-1.0.0.tgz",
+        "fileCount": 54,
+        "unpackedSize": 797597,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIBc5l6k9zJySoodr4/1/myB5j0/sW3judLbTAm5JqKF+AiBkpTcCn9Aftyr3nh9KeaKfiAL2lHmcsPE2DupupXznZA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "khwoo",
+        "email": "yujx1100@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "khwoo",
+            "email": "yujx1100@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/12cm-ui-design-plugin-docs_1.0.0_1747628919363_0.1611635771929023"
+    },
+    "_hasShrinkwrap": false
+}

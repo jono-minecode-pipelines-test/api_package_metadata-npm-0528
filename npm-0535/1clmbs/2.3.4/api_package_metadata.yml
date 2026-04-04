@@ -1,0 +1,45 @@
+{
+    "name": "1clmbs",
+    "version": "2.3.4",
+    "description": "1clmbs",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kevinwalker35jd"
+    },
+    "license": "ISC",
+    "_id": "1clmbs@2.3.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-znSyyd/2eNQRKBM05qw1Xqgy3pVXjKOXff7k7vdWPE9eNJFHA/X/3IHEKl6WB1nUb0MehrsFWFJJM/CZNVREoQ==",
+        "shasum": "fa24fc03a7a6088898736525d3c3a61aa9e61620",
+        "tarball": "https://registry.npmjs.org/1clmbs/-/1clmbs-2.3.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 722,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDcBNYfKcaqP1cu951tiIaC6+L/BSVf7QI5YIsJTJtkzQIgTdGeVkLa5YQoD02oykZWQ8gAbd+QMuXjJjpb4am7ZWA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kevinwalker35jd",
+        "email": "kevinwalker35jd@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kevinwalker35jd",
+            "email": "kevinwalker35jd@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1clmbs_2.3.4_1683489608242_0.20574683480721045"
+    },
+    "_hasShrinkwrap": false
+}

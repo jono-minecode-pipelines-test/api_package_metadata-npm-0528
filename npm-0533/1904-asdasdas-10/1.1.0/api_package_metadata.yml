@@ -1,0 +1,45 @@
+{
+    "name": "1904-asdasdas-10",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1904-asdasdas-10@1.1.0",
+    "_nodeVersion": "14.17.0",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-hk4jhNjtqnEY3tJgWEcsRtCAB8s9qUq1w1F0yrJoewel1Uk5P09HCc5BUkxbNDm1p2aTP/eAv5OX2Y2ZlVh9wA==",
+        "shasum": "c157c7cafa17f41f6857b6d5055a75f026f038ca",
+        "tarball": "https://registry.npmjs.org/1904-asdasdas-10/-/1904-asdasdas-10-1.1.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 251,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg0yi4CRA9TVsSAnZWagAAfeIQAItYoYU7bhTx8r/xYfs3\nY9aH9I9RdjqIcgynyEUzoWDrbreV4bwraZYM+mQFJF5H3hgpMPpLzYu+xSH1\nIg0ItEioMVENTPQNdqM3+LgxPrz+TvYuXK1oybOlzIZFQSufXrdZxI31LnpU\nKA5/VeW3vDuYQYaPFN1wGcjRTzQ1u3vzhlphiU2ieKqgE/5KqRZK8NVLtimU\nMa9anqElRKR+FNzb2kf+me9UMsHa63hNkxft+Vdv01JSyxFab0mUft9LVIG0\n6WATD0s6fyyyJFCeBez9DhZIF9eAfLhL7G2IjSVaGr0K7qydSMb9zls75is2\nPzHrEh/dPgbCOEI7OGOS0vA0usPPwX68NlTOGDvALnBmXgdbKT+7YeU6Y92/\n8Geksz0W/CQF6uPQh9H4gAvf7Kp7GE7eT3tbBKElfmr5y7xEN/wO5wJuLrZc\nwuI8uRfGIfRgbod6VeYV2IQiyUlKG/w2Rb6Ed9BuraMyHeoXe/lfHnSZ7rY/\nzguyQAmxf8afZQ0AaxbZPfm5oU0q80rMQN25vTT+jOv0iXfrQoYlYFAs5fpY\nEDyeiBqZeHZiyQzwpbIi8Gkuk1NPP6IajQ5rPKUi3bdE9jQAYRTfpZDspHan\nyURwMmAtAxTNaFSS6Ur7kq/9ngu/8kIezPiNlYeHKkgFThtdNmFX3HV74oGs\ngMF4\r\n=tv96\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCtSsxUnmZjq8ACP/3DPgvrAqh/GtuQjUjbStFTc3rX9QIgEFXq9ZY0UtXqGMs03C4ha/RuOz2fZo9Wm+EJg+LcGOU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "qwe896673315",
+        "email": "m15284308939@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "qwe896673315",
+            "email": "m15284308939@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1904-asdasdas-10_1.1.0_1624451255619_0.34963486107044206"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,54 @@
+{
+    "name": "1nay-calculatorcli",
+    "version": "1.0.1",
+    "description": "A simple Calculator with typescript, Node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1nay-calculatorcli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Nayab Aslam"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "@types/inquirer": "^9.0.7",
+        "inquirer": "^9.2.16"
+    },
+    "_id": "1nay-calculatorcli@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-y2zGXhDP5l6UhpbZDHeV4w3pVIIeT7b4LmHmCnuz/iWE9mRIVY4+bG6HgMVtKX0RUeKu53IxP+4Yxukm3NxlaA==",
+        "shasum": "1a534877f901291c4de6bcf6c27dece1567a351f",
+        "tarball": "https://registry.npmjs.org/1nay-calculatorcli/-/1nay-calculatorcli-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15127,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDkLnzpPHCTb7qL91nwptofXzJCYDgK+Dk9aSSQvGuNqAIhAJbf4xZ3SjKwHUQmXNFXlgrg0HEGLplMzVyV3Uo5y2fe"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "30nayab",
+        "email": "aslamnayab56@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "30nayab",
+            "email": "aslamnayab56@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1nay-calculatorcli_1.0.1_1711042341409_0.5675369477224641"
+    },
+    "_hasShrinkwrap": false
+}

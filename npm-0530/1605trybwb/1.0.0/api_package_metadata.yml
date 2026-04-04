@@ -1,0 +1,44 @@
+{
+    "name": "1605trybwb",
+    "version": "1.0.0",
+    "description": "",
+    "main": "arr.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1605trybwb@1.0.0",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "10.2.0",
+    "_npmUser": {
+        "name": "baiwenbing1604",
+        "email": "1016115840@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-KJyFSdHygnTLfUt9COXFr/9lOzzRYd/FWyDobIlj9yOE8N+NY/HxXDKv2iP9GmixW2D1YPg+2+d7mksRfDb4eA==",
+        "shasum": "d596140fcfe27e84b8c5ad56082581c9e625258a",
+        "tarball": "https://registry.npmjs.org/1605trybwb/-/1605trybwb-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 850,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbQDKLCRA9TVsSAnZWagAA2soP/14Ow0lwQU/ZcDgxY4R9\nG1IDOPIJmodtysGSxXPp1dyDkeksS46LiOPGkkR0O4QdSxyh7ba4HPqif1ra\n8/XVtEEKq7ShnyKpu2IhBE9cnbFeupZRBRUeNjBBrmxPv/diBKmHkFseQNLb\ntpq6vZYBSx4UZ7XcHEVH/8QlAPGk1sdys0H4VGEpAVcya+3P4hhUyDTsm1yU\npsYCPVcasvNYOQiNfiAi+2BhCNck0mqJP2SqofVA1GzUEmlzRtVDHKg7iV0U\nbdSWONMrDByBhJI38J3NyqSPVGvqg0qKOSyMRpveh6Ft2Zy0ERKkgf06om5I\nufbLvYVmBTQJl2B9761vIASTLxGHKeQ9KMAR9aji96EWbt4XWHe0AtgU07RZ\nWXr63AK2bytK3fQps9iYKxdvBjt/Gvd4pdOEiddX98/6jLMGQQOcVUjUdMnC\nNljKmiNeuD0fqmj3wXqon0V2egFH3a+KK4TsG9V+yk/xt/PoB5A8PP91FXxD\nowNH5PfxXnQ4ymjkGGpODsDEcPfik9LSjTqlBdy9U1v8xsSVZ1PJqq85i80z\n10KTebT4yQSAruERBmElRGytahib5RybFA7rBPchpUHE2INSXMUnPGYKDfs8\nm0jHyZq1qI0ZmQ/IgwH5dWdjp81cdtYaNz72kaCLUiLr8zylho2/i0j+8gUV\n0fZE\r\n=BRMy\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICcrNKSTel00JTJb8BL5IolXHhS/qDr5dr3LwgfsJA1FAiEAq8gnZ9+JfbMFFyEcnn7trNO4abbifyve3dcnKWj5ABQ="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "baiwenbing1604",
+            "email": "1016115840@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1605trybwb_1.0.0_1530933899171_0.5149472629530045"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,60 @@
+{
+    "name": "12ka7advanture_game",
+    "version": "1.0.4",
+    "description": "Advanture Game Project made in Typescript using Inquirer,Chalk,{OOP}",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "12ka7advanture_game": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "HAFIZ MUHAMMAD TAHA"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.21"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12ka7advanture_game@1.0.4",
+    "gitHead": "584129b322aa45d1b40506eb4ce16b9a0156826f",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-nBJ3wagrtL4ZumH2G4VsDsQDZ1xugsUpG+hw+KyYyEbuJQLsITbkM7oEjLcMxBKAW4Ggrqm4ngysm/xS3MTVMQ==",
+        "shasum": "e544b1734e27372840e02790607089e22e50051f",
+        "tarball": "https://registry.npmjs.org/12ka7advanture_game/-/12ka7advanture_game-1.0.4.tgz",
+        "fileCount": 5,
+        "unpackedSize": 24944,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCx+Ppzmjp4f4tZIUcegy+NxPSwdNKO29+a/hS4tFvNFwIgKR1/gav8+V+HjF+UigBFkOEvLlxqKB42U4eYTs54ZYU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hafiz-muhammad-taha",
+        "email": "hmabuhurera@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hafiz-muhammad-taha",
+            "email": "hmabuhurera@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12ka7advanture_game_1.0.4_1715878543034_0.328318700347471"
+    },
+    "_hasShrinkwrap": false
+}

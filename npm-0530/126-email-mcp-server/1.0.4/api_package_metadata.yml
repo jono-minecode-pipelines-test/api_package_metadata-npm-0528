@@ -1,0 +1,90 @@
+{
+    "name": "126-email-mcp-server",
+    "version": "1.0.4",
+    "description": "A powerful MCP server for sending emails via 126.com SMTP service. Perfect for AI assistants and automation workflows!",
+    "main": "dist/index.js",
+    "module": "./src/index.ts",
+    "type": "module",
+    "bin": {
+        "126-email-mcp-server": "dist/bin.js"
+    },
+    "scripts": {
+        "build": "tsc && chmod +x dist/bin.js",
+        "dev": "npx @smithery/cli dev",
+        "test": "node dist/bin.js --help",
+        "clean": "rm -rf dist",
+        "prepublishOnly": "npm run clean && npm run build",
+        "start": "node dist/bin.js"
+    },
+    "keywords": [
+        "mcp",
+        "email",
+        "smtp",
+        "126",
+        "mail",
+        "model-context-protocol",
+        "ai",
+        "assistant",
+        "automation",
+        "npx"
+    ],
+    "author": "",
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/your-username/126-email-mcp-server.git"
+    },
+    "homepage": "https://github.com/your-username/126-email-mcp-server#readme",
+    "bugs": {
+        "url": "https://github.com/your-username/126-email-mcp-server/issues"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.12.1",
+        "@types/nodemailer": "^6.4.17",
+        "nodemailer": "^7.0.5",
+        "zod": "^3.25.46"
+    },
+    "devDependencies": {
+        "@smithery/cli": "^1.2.4",
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0",
+        "tsx": "^4.19.4"
+    },
+    "_id": "126-email-mcp-server@1.0.4",
+    "gitHead": "8f405a586e2592b42f3f8abdc7c59b584313fb91",
+    "types": "./dist/index.d.ts",
+    "_nodeVersion": "22.17.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-3C1UFlGGfyIPJKm1xDBvrnRF0MrLfkqJ1hM4a/Ex0/cFHQG8bPA/N/bmpnQy16BRms3KwcjRra7oukh1BkBixw==",
+        "shasum": "9b895c2de2993bbd38c4a8cb969d6f8d13c4bf1b",
+        "tarball": "https://registry.npmjs.org/126-email-mcp-server/-/126-email-mcp-server-1.0.4.tgz",
+        "fileCount": 6,
+        "unpackedSize": 23179,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIGUl5p9u5XAbOruWFdjRoKxZH5p1j2EZHQ8+3anINbkMAiEA34gm/ZrHndm4IyKd0TYSRaT1eSA0On1RThYtfvk8m4M="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "tanwenxin",
+        "email": "tanwenxin.2022@bytedance.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "tanwenxin",
+            "email": "tanwenxin.2022@bytedance.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/126-email-mcp-server_1.0.4_1755172673887_0.8490108615952938"
+    },
+    "_hasShrinkwrap": false
+}

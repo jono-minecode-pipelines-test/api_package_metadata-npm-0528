@@ -1,0 +1,56 @@
+{
+    "name": "1r-currency-conveter-rao",
+    "version": "1.0.2",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "1r-currency-conveter-rao": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.5"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "init": "^0.1.2",
+        "inquirer": "^9.2.17"
+    },
+    "_id": "1r-currency-conveter-rao@1.0.2",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-whlROw3/ftqAk3ZU0r31HEGogSqdMeaS6+P2BlKfXgXY7K4qJAKCyDa1wZ2pBUQ8INi2LXHhafcg1Bcgxq9DEQ==",
+        "shasum": "a3725c93e3a2038e00373f069e0819b3dbe7e253",
+        "tarball": "https://registry.npmjs.org/1r-currency-conveter-rao/-/1r-currency-conveter-rao-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15903,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD4SbiuY8RVdF2sijFDXwNZxA0FvXcR4Es+mo1z15b56QIhAKB77XyG6GokzM1BP77FcXG5D6gGT/YHPf2kT9myF0Z4"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rabiaarifali",
+        "email": "khanzoni361@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rabiaarifali",
+            "email": "khanzoni361@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1r-currency-conveter-rao_1.0.2_1712499747038_0.7118352814429503"
+    },
+    "_hasShrinkwrap": false
+}

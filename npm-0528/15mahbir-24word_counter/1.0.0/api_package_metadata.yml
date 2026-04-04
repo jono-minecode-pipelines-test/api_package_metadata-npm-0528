@@ -1,0 +1,57 @@
+{
+    "name": "15mahbir-24word_counter",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "15mahbir-24word_counter": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"MAHEEN IMTIAZ\""
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "15mahbir-24word_counter@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-ahDt5b3N4676eYaK9pyndBZ6Ipbxg5e7+ApAo58NFWCrDr3Hf7PT7OEwkJt36ufR/Pyk5X/Dis2cMqJ2gn5+cg==",
+        "shasum": "af9294a3d701c6307d4bac50f842efa37323c2e4",
+        "tarball": "https://registry.npmjs.org/15mahbir-24word_counter/-/15mahbir-24word_counter-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13796,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIC737byR+R1RbqPd3O5Hz/aaBle4srlx0wyIyfMlxHWyAiAa05Z7B1HlVifuLNw8RD2yiTxTxfpcVVCetB4dustoUQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "maheenimtiaz",
+        "email": "maheenimtiaz536@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "maheenimtiaz",
+            "email": "maheenimtiaz536@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15mahbir-24word_counter_1.0.0_1718230073687_0.07442333307557036"
+    },
+    "_hasShrinkwrap": false
+}

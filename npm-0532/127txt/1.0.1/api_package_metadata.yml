@@ -1,0 +1,47 @@
+{
+    "name": "127txt",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^4.1.2"
+    },
+    "_id": "127txt@1.0.1",
+    "_nodeVersion": "14.18.1",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-vYTOPQ6Ns1enHc6FonQsJiYFz+qklbKXVpBl075/2UOuts67lDlpdYQkZD7JVysa/9wcKChj21OpEv6fEkkdFQ==",
+        "shasum": "7391739d62f4cd4c141b06661ddf9a419c1002cb",
+        "tarball": "https://registry.npmjs.org/127txt/-/127txt-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 270693,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhsAhQCRA9TVsSAnZWagAAeX8P/R/kDS4QTfaygBwXMPFF\nXJ2WqHS0JOAkEd6ma80SDI4PAInDd6VPTMS/bMURh4mbSN87UpKDOJaG+eE3\n6xGbZ2LcwQlnb6zKIFf6SbqvTWa7YyZp1Hu+D+1JuHCs54gnYUUyd3VnwqZN\n0TtNrmK95d2rEyyRSG3Ki9vzi4dM2Nx3QZvQYpQOKhqRTODvIb4o35pXp5lx\nQcNWACjlAq/TkFuUOtq4eDx44ntx3MKo/rjtQKIQIrC7hbvQtMR8CozinwXa\nOL9kkkTQHbvFedGz53N6BAMXoBk9muaXdK2mSAKxfAK3DO3p2PNKHd3PMxL7\nM7xaYguigQ73acFL/bqQx9zwQ9li6DiPmt496SqMG5uTVYIRSZVaAfveOVHt\nBOHzXuUczGbTt+AA7cCIKh5cVVQt+oQcWz0sCsvC77pDLksj4eX139srUE7f\nwkGlyoM7TTK6v30lzo7EZd63GSStGzrywa8WbkG7XPJGDupsUW0GWWWTUi4U\nLp9l7B/b1EKZJ4jCgTZdX3OB7OIqUP6aCZyfVCaqCogyPHl/S84PB/ED2F7C\nKzWpeikuyojKUvNucXAxaQwLlEh4BM8Y2HUIJxJnheLg/CaF0f3uWn9lVnCt\nYAXSS4HXzOXsbrwkRg4f2WNf/87xQlp3E8+cM4GeDyn0rI5NWAsjcwkCu+Ph\ncq3L\r\n=auxy\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFctVWf2nqyGen5L9tcqMLRJStKNty8ENz58H0wBk/eCAiAOtQxpUPAI5GzekaZwik6hr8QyRT7q7VBmo0zrTkQLnQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liuhaha55",
+        "email": "1787203021@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liuhaha55",
+            "email": "1787203021@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/127txt_1.0.1_1638926416396_0.3341259319828511"
+    },
+    "_hasShrinkwrap": false
+}

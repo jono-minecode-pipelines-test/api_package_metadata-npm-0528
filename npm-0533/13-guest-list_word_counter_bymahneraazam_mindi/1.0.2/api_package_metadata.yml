@@ -1,0 +1,57 @@
+{
+    "name": "13-guest-list_word_counter_bymahneraazam_mindi",
+    "version": "1.0.2",
+    "description": "word_counter",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "13-guest-list_word_counter_bymahneraazam_mindi": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "MahneeraAzam"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "@types/node": "^20.12.7",
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "13-guest-list_word_counter_bymahneraazam_mindi@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-AOBxS+Tay8Z/kOOPBHregHFQ9VXGVX9RBGrV3SBSJtt/WPQ23VZeHoAStZLlW016xOnu1xj1jXtNM0NcDTosEA==",
+        "shasum": "96fab0259ffdb4051a6216990a9fbc9be37e8dac",
+        "tarball": "https://registry.npmjs.org/13-guest-list_word_counter_bymahneraazam_mindi/-/13-guest-list_word_counter_bymahneraazam_mindi-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13457,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCvo9pVCUK+cx5koWCWUaO1FzEHxlk76VRbrupJu3zB3wIhAKJbKQXvnGrRZ0v6R1hO1fZBCYhhdMlKALYdXzUsldCl"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mahneera_azam",
+        "email": "minheraazam403@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mahneera_azam",
+            "email": "minheraazam403@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/13-guest-list_word_counter_bymahneraazam_mindi_1.0.2_1713381057871_0.1245370754347368"
+    },
+    "_hasShrinkwrap": false
+}

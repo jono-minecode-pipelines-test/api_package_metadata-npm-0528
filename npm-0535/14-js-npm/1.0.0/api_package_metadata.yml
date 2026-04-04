@@ -1,0 +1,50 @@
+{
+    "name": "14-js-npm",
+    "version": "1.0.0",
+    "keywords": [
+        "ch43",
+        "generation"
+    ],
+    "author": {
+        "name": "daniluna"
+    },
+    "license": "ISC",
+    "_id": "14-js-npm@1.0.0",
+    "maintainers": [
+        {
+            "name": "daniela_luna_perez",
+            "email": "danielaluna.contacto@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "e179625ef410022ee27dbe391e7993eeb4a1c12a",
+        "tarball": "https://registry.npmjs.org/14-js-npm/-/14-js-npm-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-omhsPaK/iSADK819XXDvsRfxqcy7vmGCaWdI1X+rdETkb8tcHME136Wty0f+ue6yPs1zK0+IIJOp41Mo8HYlIA==",
+        "signatures": [
+            {
+                "sig": "MEUCIBLZJmh99TCanWXMthdGIjADELUrlvmEs9sjTFu/JV0HAiEAp4rwvOai2uoCOd9Xhue0WNYCHklORC+Zu463hxLrn9Q=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 2259
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "daniela_luna_perez",
+        "email": "danielaluna.contacto@gmail.com"
+    },
+    "_npmVersion": "10.8.1",
+    "description": "paquete para determinar si un n\u00famero es par o impar",
+    "directories": {},
+    "_nodeVersion": "20.16.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/14-js-npm_1.0.0_1722024631707_0.48613374867455095",
+        "host": "s3://npm-registry-packages"
+    }
+}

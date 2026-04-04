@@ -1,0 +1,45 @@
+{
+    "name": "1811a-demo-demo",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1811a-demo-demo@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-30riW7RMOb/3ygX5dNzG7ke/zJReBGiW13BdmY88sACUGHvVYJhJgXpZc9buMqNKS0DOZzqXEmuVvwtq38R+/Q==",
+        "shasum": "325c692f2b8edbdfce3905f9d817e13706919879",
+        "tarball": "https://registry.npmjs.org/1811a-demo-demo/-/1811a-demo-demo-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 465,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgoyk4CRA9TVsSAnZWagAAmSgQAJUCkQa4buf32Vnlzk9c\nVdJSYziK7UfvlTuFKcfEFijCxxV/cDr5iHfQfw3CaImzeOx25Yh/jN873qqq\nIQr6EVvEzcIDLeDYhhsnstkNJhetCkkurgJr3d8QmrklTKosE32R9a8YZ/2R\nETnRJv+0ho5w05lxCJmVcpyX4AE+gR9ao2M9TjxwEagX8+Tf0EZgqpS60iea\nIm/g7d/bpEGAQp+WUq15jHNBRwm9w3vUUnpV+Cyfy7X959HnppfSRH4TkLLW\nikGY8pVRxd6x9GtY45FnuSMymvjFlY2O4Ct/YBmzOc40PsVqJd0cON3zFg57\nqE0q77V2l92ENpsGmj3SuaE00uFm8EAEmZyJvNqyEwnQJ9JiHfpiB69k2/is\n+kEG/dxjLO/hY4UZYeC3YyntWvcsNyfevSwIxquHAlUq20x7hMeAeUPdZhSd\nMlQuj2wunoFYnldT40JBVNos0TlNG7YonGrlJBhurH3PvUSglHD9RJz5b6+4\nQrh3lxVmZeYxMLvP9gMcOBzypP/+IduXlikDna9Tu3i7OL+SBrLmLMFoiY4Z\ntyMqX3eIq7ycexNDmcu7kHBOsCeum74DuOFOSgODoaUGjrc4j2fPIn91j7+a\nNbIvUPUPlU0DQNPG3ZfMwVf5vFqB1xe7RKRKdS7K0ILibFHS3qqoeTfjZgKG\nrqJL\r\n=cW2O\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCfYFNBBoBvdGG/yTECWGqGtBbBQVRL1NWBfMzIHI3fqgIgYvf2561GQHYjOVVez3XXOaeGzZNzDS2kb09X2Aa9YQk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "siyu123",
+        "email": "z912359870@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "siyu123",
+            "email": "z912359870@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1811a-demo-demo_1.0.0_1621305656053_0.8967885570309206"
+    },
+    "_hasShrinkwrap": false
+}

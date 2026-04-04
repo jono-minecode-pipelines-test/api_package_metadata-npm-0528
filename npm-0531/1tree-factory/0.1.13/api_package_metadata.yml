@@ -1,0 +1,71 @@
+{
+    "name": "1tree-factory",
+    "version": "0.1.13",
+    "description": "Factory that facilitates creating 1tree instances",
+    "main": "index.js",
+    "scripts": {
+        "build": "gulp",
+        "test": "mocha"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mojule/1tree-factory.git"
+    },
+    "bugs": {
+        "url": "https://github.com/mojule/1tree-factory/issues"
+    },
+    "homepage": "https://github.com/mojule/1tree-factory#readme",
+    "keywords": [
+        "1tree",
+        "tree"
+    ],
+    "author": {
+        "name": "Nik Coughlin",
+        "email": "nrkn.com@gmail.com"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "1tree": "^0.4.12"
+    },
+    "devDependencies": {
+        "babel-preset-es2015": "^6.18.0",
+        "gulp": "^3.9.1",
+        "gulp-babel": "^6.1.2"
+    },
+    "gitHead": "3d7ed3311295b38076e40a6ae0cc8ebe9a633660",
+    "_id": "1tree-factory@0.1.13",
+    "_shasum": "d52e300bf97c8ef81219902ba424100434be89fe",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.9.5",
+    "_npmUser": {
+        "name": "andybell",
+        "email": "andy.bell@informationage.co.nz"
+    },
+    "dist": {
+        "shasum": "d52e300bf97c8ef81219902ba424100434be89fe",
+        "tarball": "https://registry.npmjs.org/1tree-factory/-/1tree-factory-0.1.13.tgz",
+        "integrity": "sha512-YS27unMKK01AH/X4SNyO4N2r2ePE0SIG8kIKE0Uh1ExqWckcX0/QfjuzLunwTBwffRrTmRpbBPrG2z0lhOhr/A==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD9I2KmszbE01kaW5YLh1r67W7VeZ8GY7Sl+as7ni9fSwIgQQCpTNCW9sc5+BWuVJkH99iCqTB9eqSzB6plngAiz18="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "andybell",
+            "email": "andy.bell@informationage.co.nz"
+        },
+        {
+            "name": "nrkn",
+            "email": "nrkn.com@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/1tree-factory-0.1.13.tgz_1486595887273_0.5338496461044997"
+    },
+    "deprecated": "Moved to @mojule/tree-factory"
+}
