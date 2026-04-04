@@ -1,0 +1,45 @@
+{
+    "name": "12.2hudong",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "12.2hudong@1.0.0",
+    "_nodeVersion": "12.1.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-MASEXD1oFQPcLwuzJYmRpbMoR8akPMNMgdjg6vCp1/1OFcGGF65hRQESUALmL4kLgZ4au+V1FM6k2cFLKQb3xA==",
+        "shasum": "3d9b1e2a060ea2231eb902b7df9d42cd8ba939c6",
+        "tarball": "https://registry.npmjs.org/12.2hudong/-/12.2hudong-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 47517,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJd5F5zCRA9TVsSAnZWagAAXIIP/ikOhbFtBenkTU7surGV\nP/5ykfZcEeCyWRBx/mVbgKE18156Yq7e/5GU+gnswhbBMSiM/CtxhuR+S/UP\nRP/Iwr8t7JXNjT9OkOlyuvZdycqXI0jFsZTfYZjOj8UksRgWLUTGzQzknfQn\n7u4jfqWCR9fDOnwAoaJiIVOrhPZzBIK/2wpxF1qpzLvSpTXIlZTZpYS2Oz1f\nva4YonWF0vp3anDNSJs9QSF5vGhfbEL8iyh7S/1rMXkVm1pLezEUt3Pty+7X\n+4pSpBH/ShnW6I8G61GdVMPGDaq+bAP1ljsJ+9HtvuD59XqTR2PyEBlOTh2j\nlE8JkJuu/RcYBZDS3s3qBp/yny6ff4/edlsZmk8FpuXWPbXYvSOl/JBZ69Pp\n2yRsuz3RUeghdENPKdVSXHuAOHiBfmPAEe/XDsipyHQDqaEyEJnUiKbM6xU3\nrQu5B+9ZZoSDKo4mwhQVM/PnDfszjFMiFOKw6GBv5Fydb7lE/nmVi0Hu2P1b\nhBb7DnO45bgnI3ft9w7HT0WcMhyQOXdu8INxkXt2kNDnLRCFxoMlJe/9nm+N\nt8LWQy+mw3iyGkWCou2yU7S5EtAeRG61YZ+IpsBGfpUH+axXxVdf2LpV0qGC\n5DMCA/zVXNhsbiP1IwkXhZ6yQPjnWoqpUhiit4y89/R684sqjDt98J9gTWuK\nbWqA\r\n=4/bT\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCVUNcz7cs2JREeoa3zYUOad0E/d1mhxZEwFAH84ykE1AIgHKqrc5kAE/WQw2cY6iKx/qVWgsIEuLleMIkDUiVJsLI="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "hudon",
+            "email": "1783260996@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "hudon",
+        "email": "1783260996@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.2hudong_1.0.0_1575247475323_0.5305867400339956"
+    },
+    "_hasShrinkwrap": false
+}
