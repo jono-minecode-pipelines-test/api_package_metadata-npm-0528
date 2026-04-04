@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix",
+    "version": "1.0.0",
+    "description": "1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-r1sVZCR1CY5Sb/aX+hsaymKEnhbVugQY5U8/48/BMpPRZsorO9H/oZj0YEI50WTDYAkvSJ0M0zXlLKXMRV5Bfw==",
+        "shasum": "49e57293cf69840e1c96d45ca66860fe45933752",
+        "tarball": "https://registry.npmjs.org/1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix/-/1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6446,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCxTkQKpJaZZPOOQ8hffBkc/Z+cnhnTKR2ant6SoWK/mAIhAPPBdNODMprltzA9JEBa3m+QIUPkoVBBAE6u7aaM2h7x"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxGOACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpCWQ//YXsc+CHCq6szxp4078mZVNIGRWMPZItg/jyiJgUbpgbq34az\r\n7qCO+V3Pgq8ymh4juOQYE1j4LV4NX3ztmsL56hQdLjVHyTFdLU2ZhZrbMZFr\r\nHwUFQQ5DKhcGw8nVVFT5rYE1TXwpsCJ3D5JLITDG69qalm9x/v/qXSBVVPIm\r\nb9y9Qols2qfNsfCmHAZkRFaKRvmD7U7okxlgRRqy+WyCq4pNxvb+2bozAuYT\r\nIHCtxh3xpN/wmuSlzndYXlLNMucLtOZvnf5LMvRcPIHOq0Oo5gKWRcaiGyGx\r\nDuzZcQdBbYS4FQZFr0zxumZs+VkLjTOdhmM1t9xqws+71i6jBN3I4LICKyd+\r\nBm54bvYoO+peZDKBMfJBu77GdTzEPEs4lUmDFdbAAZbMWdR6PZd2CKO+7+5n\r\nsHvmK6ZmrSt32ILGfeIFi6Tb4XE8Hdw0dxgF/3HTLeKsLyk9A44KG2NQrPsx\r\nlNCIhW4ZYEebZDLxKVVekS0Laezyaa5JZiGuwrWacGmFam9RxyBj1hYVyAeP\r\nYuGT1KLTjt+FLR5fjpFH8tO6B3m1c/ngioVJX8qUhDjviAgRpTCDZwHSMQ4d\r\nGSOGXIofe1eOT1MSVWFBizpGWe3jhnaaK+qM/EaC8DXgOH90jKqFi9yTxHZo\r\nLH9uIrMfCqATVNq8+ivnHkNd5m9AXwtES0c=\r\n=OPON\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "djaxzhidvbgf",
+        "email": "djaxzhidvbgf@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "djaxzhidvbgf",
+            "email": "djaxzhidvbgf@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-ne-prikhodit-dengi-na-kartu-pochemu-u7evx0xix_1.0.0_1682117006446_0.8003988867839511"
+    },
+    "_hasShrinkwrap": false
+}
