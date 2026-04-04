@@ -1,0 +1,56 @@
+{
+    "name": "11fcli-number-guessing",
+    "version": "1.0.1",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "11fcli-number-guessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "11fcli-number-guessing@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-f08dtDGNYNbJR+TS6swLzFiRig9+zwbPtX1zItv2tFWwq6YjmM4GRhHEY39UoO1Ow1EjfY1TEEReX3LLh8zalQ==",
+        "shasum": "b8503d561ee4a3025820ae790e78a9ab9e2abb40",
+        "tarball": "https://registry.npmjs.org/11fcli-number-guessing/-/11fcli-number-guessing-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13726,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD5kGhWdpUI+Qzxwii8rfn2EREKaB1QElY+qnTQbF6BZgIhAOTL8+5pNhk7zfobdq1UnKuv5eFlngkdBAii7q8VMx/8"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "faiza..",
+        "email": "munniabbasi22@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "faiza..",
+            "email": "munniabbasi22@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11fcli-number-guessing_1.0.1_1711939338446_0.10487493479812149"
+    },
+    "_hasShrinkwrap": false
+}
