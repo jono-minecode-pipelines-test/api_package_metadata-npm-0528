@@ -1,0 +1,71 @@
+{
+    "name": "0xinstantly",
+    "version": "1.1.4",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.1.3"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "postcss": "^8",
+        "tailwindcss": "^3.3.0",
+        "eslint": "^8",
+        "eslint-config-next": "14.1.3"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "main": "postcss.config.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/oxinstant/instantly.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/oxinstant/instantly/issues"
+    },
+    "homepage": "https://github.com/oxinstant/instantly#readme",
+    "_id": "0xinstantly@1.1.4",
+    "gitHead": "5532ecdddb9c715bd2a6e7d5edafbe6258d5ef0b",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-HHwDirCwi6edYEyp4atuoFEyBsolL/IKaNAB528iqURRq9Ir9X/11umkyZq3sJrR1dhGumitr5WuaGCvBWKv7Q==",
+        "shasum": "1ffee6cc30ffe4edaa98bcce66edbcc6fb594de7",
+        "tarball": "https://registry.npmjs.org/0xinstantly/-/0xinstantly-1.1.4.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38556,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHH5E72VYs3eH5zjtn8elwZxdV/U5iulmC/0plAJxx98AiAOhL4Hj0zTQ0C5O/48WJo3AzQcCX5qk7IRdeLGC2LtwQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0xinstantly",
+        "email": "rosyidamarliani@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xinstantly",
+            "email": "rosyidamarliani@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xinstantly_1.1.4_1709896160226_0.18898690776763938"
+    },
+    "_hasShrinkwrap": false
+}

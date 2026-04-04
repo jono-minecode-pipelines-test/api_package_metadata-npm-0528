@@ -1,0 +1,68 @@
+{
+    "name": "0bit-mentions",
+    "version": "0.0.1",
+    "description": "Mentions for 0bit",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/channingbabb/0bit-mentions.git"
+    },
+    "keywords": [
+        "react-native-mentions",
+        "react native mentions",
+        "react-native",
+        "react-component",
+        "editor",
+        "mobile",
+        "ios",
+        "android",
+        "mentions"
+    ],
+    "author": {
+        "name": "Channing Babb",
+        "email": "channingbabb@gmail.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/channingbabb/0bit-mentions/issues"
+    },
+    "homepage": "https://github.com/channingbabb/0bit-mentions#readme",
+    "directories": {
+        "example": "example"
+    },
+    "_id": "0bit-mentions@0.0.1",
+    "_nodeVersion": "14.18.1",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-oiFFhArBQ54dusuG4Csr2b6w6iN96VIc37orKxkfaJGIDRma4oWahF8ZK/BIEquvZbtBg1gmFvc1KuHYtFhHSg==",
+        "shasum": "4fff08f0325f149b787fef1b8c9aca3ac529ff70",
+        "tarball": "https://registry.npmjs.org/0bit-mentions/-/0bit-mentions-0.0.1.tgz",
+        "fileCount": 22,
+        "unpackedSize": 1546475,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh9MouCRA9TVsSAnZWagAA828P/2NU7hQQBGzBjxJHjwue\njkYrK2MUjuQB9WqshHzHutKLMR1inil/pEFAocORac9BjjtKnkLZabw81ASB\n5Xd6QT2COXbQOH00Wmj9J0rF0wVkVUsFltV9tCEvaJ6Tian/t7tRnZw/Fbiv\nwSq903Z2ijkqPO0NurYaPMdNiwR748jsnGRQAKkIXh0CoV1p03raavJ+4E5Z\nq8VQg9H6elMpbGj5/vnnpH3eE4kLxoE2mmqhBSVMOH9+a5EN4gSLAEScMb1I\nmBVSw5qsk28h5NAJxHOJmv8Dr0nWbR0uSrHlW9qTJjneka5EXVihGH/qs5HF\n1XTNWCnWBsV3QgIjmsSTz9MuBtERVceS1u4/kRj7imrEkvZIaAu5UGilLwAB\n52Ca+ZfOkgzW2lWLTyJKUPweOkiPD2FaaOSxQV/EJQqc3WrC2S8YVTLd4zUY\nF1QrJlnzm0F9Lps4stCEsnFbMlHZYMSD0U6HrfumFfv5asHIeIz9PnZe5Crr\nQguzmhLs4+BuALgH5oZFlcfnTWXET8lUT2etdoCGhKhSjlZTv3aOLBSIH5FM\nFTVWjO1N+7ywXQ0PH+F5rTk+nJOyN84aEjVQIb2Op4ojk277zKTDkCcdj9gE\ncxIg/ObEVcJ8CWm93cKwQsmcnlbyjsZEE8LbwnQmGN38a75HrRevx3h4IzR4\nHeej\r\n=ImDq\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFop961UNBn1Td6NG5OYoWIBgmd4Dfy+R/YJ476g6OWRAiAti4xMA/2MRwW3iFadVadjldlk7wVyH8erB3TxrTtNVA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "channingb",
+        "email": "channingbabb@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "channingb",
+            "email": "channingbabb@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0bit-mentions_0.0.1_1643432494633_0.9655642458977223"
+    },
+    "_hasShrinkwrap": false
+}

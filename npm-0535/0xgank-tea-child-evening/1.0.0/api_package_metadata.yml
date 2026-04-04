@@ -1,0 +1,47 @@
+{
+    "name": "0xgank-tea-child-evening",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "tea-helper": "^1.2.5",
+        "tea-rug": "^1.0.0"
+    },
+    "_id": "0xgank-tea-child-evening@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-lpzBRBIugRPryatqOsGH7NtVQptoDOeCJRczr3LGUdTolnheprzu97fJ7jTT5XrlWI/waBFiLAkEiGyBuP5LIQ==",
+        "shasum": "58129173a7abc43f59b09664e3f445fb997c7b98",
+        "tarball": "https://registry.npmjs.org/0xgank-tea-child-evening/-/0xgank-tea-child-evening-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 668,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDNfuHjMpG6QDQfE+JwmuywLz/5P3GFNERF/JNeEa+UuAiBmVoANkbI/ZoSCDSRnTKjIzM3hbcd7Hl+VtBkBN+i/og=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "tukangngising",
+        "email": "pengisianlita@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "tukangngising",
+            "email": "pengisianlita@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xgank-tea-child-evening_1.0.0_1714639267844_0.8623940353796995"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "0e1x20",
+    "version": "3.2.3",
+    "description": "0e1x20",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "charlesjohnson17nn"
+    },
+    "license": "ISC",
+    "_id": "0e1x20@3.2.3",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-FCeLNQxAJOpu8/TiAyyb7IGRTr0ZruZ3foy4Tshg84QdOSHQ4geQfrU9RAF0bKIBPWiyAtc8UAr3tuFWQWZyiw==",
+        "shasum": "1a22df020934dc214d221b34b36018ad3ab7d839",
+        "tarball": "https://registry.npmjs.org/0e1x20/-/0e1x20-3.2.3.tgz",
+        "fileCount": 2,
+        "unpackedSize": 976,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAgSxmwBY1ra/9Rg6QuO38nSvl828itS2PKKYcRkfe2XAiEA7QJdj5IJxos0iWWeEkQKW+wV2Pe+ZNPumgrb9HvEOdE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "charlesjohnson17nn",
+        "email": "charlesjohnson17nn@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "charlesjohnson17nn",
+            "email": "charlesjohnson17nn@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0e1x20_3.2.3_1683489878461_0.14063172605103902"
+    },
+    "_hasShrinkwrap": false
+}
