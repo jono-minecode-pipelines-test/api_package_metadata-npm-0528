@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz",
+    "version": "1.0.0",
+    "description": "1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-0dTxiVUtwV9KCQcs1pAZ+qKmo89ohLr/bWT7yorpWcdEsERWMuyXfrPHdnjysTcUQ0bNicO1bQ8yJwg3taVJbw==",
+        "shasum": "35ea127b4d05cb222560f3d70a3863018c11cf85",
+        "tarball": "https://registry.npmjs.org/1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz/-/1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6325,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD8IYtl8GPL9f9Osd9kPzuy2E9peciajQ9Dddj6mqmCRAIgcgQxsUbDM+eVxLwUdXKp4HF8SgDfoDbq2JJRX3XJkEQ="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxH8ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmofMA//cF9cDdbD9EE0PdNpCaB2GPn7lW/UUPjT9sB32mjXSpCi/EsZ\r\nyXPO/4ZgkYSdyX8lDoCdqw0COp8xKb0RigQCrbANU4CMI13BnQgDVl+KQxlf\r\ng1t12cepWbH5ePP6n65zki5dWc4UgMJCLrNmuGIOGx+1l3/NwabA9dRxBm2D\r\nD7JKGhN1bdP+uyIC178zD5pHr3n39/PMqK0VJ3+UCS/WZmRbndlkQsaPzgQK\r\nJlumVzKjk8mSZimTZ4yUHKspgm3UN/vrJiYwJZbhaYgfR2gOu+AQObRzwM4d\r\nQgrsjEpbH+2RCWLZSSWjezdObTu0FcLYzKFmidcdeAxpdVs6nkSOXapRJm7C\r\nQbS+1XaFNIzPe+3Zu9jzzIAAjcKeYDzzLg74NhcPAolmQKdWwzhUqpIF1wZo\r\njn4rZrA9e4dU8kvekf5ZngpQw9qN8HjIi8cdAQ8eGTJTIj/khxQ8rbgBCOzJ\r\n+npRkPQJLebrsoskwBx6aEnHLqJ1TN/WWo9UcO8hnxpdP7G4vf3YdIQOmg7d\r\nqoQOyHDWDEGyl0fg3SRdwVtUFI9GB+QDqKkBsJIu1ZzvMusxjQ9q/t9YfarA\r\n2TrskF0HZtMsYdWErW8RD/S6iTHFy77D33siRaw0qc3HVvM0vIZxLSVKoHGQ\r\ntNVB2pQA1jl1hWd5YihUIHGCtHEblomfH0U=\r\n=R6IL\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "agknvadxbvxw",
+        "email": "agknvadxbvxw@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "agknvadxbvxw",
+            "email": "agknvadxbvxw@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-alternativnyi-adres-na-segodnia-tet8a0kdz_1.0.0_1682117116791_0.3691456492442109"
+    },
+    "_hasShrinkwrap": false
+}

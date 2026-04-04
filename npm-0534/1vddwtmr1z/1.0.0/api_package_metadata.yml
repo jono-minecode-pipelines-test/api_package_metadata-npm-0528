@@ -1,0 +1,66 @@
+{
+    "name": "1vddwtmr1z",
+    "version": "1.0.0",
+    "description": "Generated solid packages",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Kafiirr/koberious.git"
+    },
+    "license": "ISC",
+    "keywords": [
+        "infra",
+        "koberious",
+        "tampikober-framework",
+        "artificial-intelligence"
+    ],
+    "dependencies": {
+        "tampikober-framework": "^1.1.0"
+    },
+    "_id": "1vddwtmr1z@1.0.0",
+    "gitHead": "c1623d40802e597041199d09cf95fc0012aaa667",
+    "bugs": {
+        "url": "https://github.com/Kafiirr/koberious/issues"
+    },
+    "homepage": "https://github.com/Kafiirr/koberious#readme",
+    "_nodeVersion": "20.19.2",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-4BpSd77d6SUynCCd/qr/7jnTe4sTR8Lggho2oJimo47/OAi1fobWEKsJH6UV/R2Gk6lxIUvJLBt2sF1JF2UFSw==",
+        "shasum": "639cfc4edbcc949a7ae56ef47e3f42e41acb5ffd",
+        "tarball": "https://registry.npmjs.org/1vddwtmr1z/-/1vddwtmr1z-1.0.0.tgz",
+        "fileCount": 211,
+        "unpackedSize": 938838,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIHJw3nhfbxAZIAz8woHBG2enS3x9ahAmGMF0+XVhpIgvAiEA1SdjT1hUx7gMO9lzcdmJwGcsLiyFkBKOztAyv85FjnU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kafir",
+        "email": "kafiirr.666@gmail.com",
+        "actor": {
+            "name": "kafir",
+            "email": "kafiirr.666@gmail.com",
+            "type": "user"
+        }
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kafir",
+            "email": "kafiirr.666@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1vddwtmr1z_1.0.0_1750892023853_0.8450389647325713"
+    },
+    "_hasShrinkwrap": false
+}

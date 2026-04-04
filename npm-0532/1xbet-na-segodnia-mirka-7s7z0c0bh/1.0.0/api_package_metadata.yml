@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-na-segodnia-mirka-7s7z0c0bh",
+    "version": "1.0.0",
+    "description": "1xbet-na-segodnia-mirka-7s7z0c0bh",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-na-segodnia-mirka-7s7z0c0bh@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-3gAH3zuQuIDmBHqpLKmOtaAGMKx4G2PfdaltBMR6rraak+zsn3IeC1UUDEjRASg0iEIufRIhgczzASdbWEwGqQ==",
+        "shasum": "2b45fb7dcaae4c86d06704923195d5e8fb216b63",
+        "tarball": "https://registry.npmjs.org/1xbet-na-segodnia-mirka-7s7z0c0bh/-/1xbet-na-segodnia-mirka-7s7z0c0bh-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7956,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBlitTMxPpJjqNxr/wv/NpxXHnasVXE4iL+J5xPBYi4RAiBMltcnigMMSgOZv9gNGu0LRonFvZTUcViAIH3n41OqDg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxIZACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqYYRAAiHbTh6NgPzO4afrK9zNsqXH3+tDqwmdJD3Dg80XEOBQDEea+\r\njCtDrGPgIFCEa/l8uaNGFXt51U+fwsNbDPyQYeBrQfl/X5Mp0EAcICCGQNXs\r\nescy+y1JPTwABYS7bXy58/OI6vArpUYSeQLlBlQgpJM4oZMTIJO9SBo9iAbb\r\n9TLgU4CqQrFN+sNhVp1rmIt4lg/EwTqRvrQ3uvSNMZteVP2Drkq4hAyAI4yV\r\n27YA+Imp0a2Tf2jcvsh3NuUhR3vCf83qE2/9PEzyavVVtet5hAcxz5rr6VXg\r\n9ChW9DqdWIlOu+5pVV/ps9jtOc0bGfQCHvHKUyy4yYvfnfZ9jkffA3eDGPWI\r\nK19IyKkaa/it2G7eGlAYimXEkm4O8GETzR92oAkwaepoyrupPzQ4WC1qVVAD\r\nDThB4N7EMS5gXZl+dYkVUFtfP6WUzMeOVyzoMq7u2jBzaoIqgNwrwljQOSNI\r\nLnuPMGc52ABLN2RfTG+uwtNsi5nRF49IvhqAABKlaAGAnOkyXC/gf0Px6z8q\r\nyeNjBwFWaz1UCQfRhgrHLNGAWZLfwRYmDUdOlsDl2VF6Z0B5iF+uP6I9UmFF\r\nKNpPit5J9UxvNHCib/FU/IvrMMS0479lHUkOdFjqAjd3vwh8MLqhUMjOiQyZ\r\ncuys4+N4kXrKlinkRLZgeryFT5yeInzAPDw=\r\n=wkC4\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "slzkjlqkcgtz",
+        "email": "slzkjlqkcgtz@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "slzkjlqkcgtz",
+            "email": "slzkjlqkcgtz@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-na-segodnia-mirka-7s7z0c0bh_1.0.0_1682117144995_0.1533671768728111"
+    },
+    "_hasShrinkwrap": false
+}
